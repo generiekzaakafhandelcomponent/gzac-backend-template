@@ -43,7 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout template (self)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -58,7 +58,7 @@ jobs:
           echo "template_tag=${VERSION}.RELEASE" >> "$GITHUB_OUTPUT"
 
       - name: Checkout monorepo (public, read-only)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.MONOREPO }}
           ref: ${{ env.VERSION }}
@@ -82,7 +82,7 @@ jobs:
           grep -E '^valtimoVersion=' gradle.properties
 
       - name: Set up JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version-file: .java-version
