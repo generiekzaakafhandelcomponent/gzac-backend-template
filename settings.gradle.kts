@@ -20,7 +20,7 @@ pluginManagement {
         // Kotlin
         kotlin("jvm") version kotlinVersion
         kotlin("plugin.spring") version kotlinVersion
-        kotlin("plugin.jpa") version kotlinVersion
+        kotlin("plugin.noarg") version kotlinVersion
         kotlin("plugin.allopen") version kotlinVersion
 
         // Checkstyle
